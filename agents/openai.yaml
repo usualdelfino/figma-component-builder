@@ -1,0 +1,4 @@
+display_name: Figma 组件搭建
+short_description: 读取 Figma 变量和样式，搭建组件、文档与规范画布。
+default_prompt: 基于当前 Figma 文件搭建一个基础组件，先读取变量和样式，输出组件树，确认后再写入组件与规范。
+
